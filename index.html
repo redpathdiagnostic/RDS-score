@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RDS Score">
+<meta name="theme-color" content="#0c447c">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>RDS Score</title>
+<style>
+  :root{
+    --bg:#f7f6f2; --card:#ffffff; --text:#1a1a18; --muted:#6b6a64;
+    --hint:#9a988f; --border:rgba(0,0,0,0.12); --info-bg:#e6f1fb;
+    --info-border:#378add; --info-text:#0c447c;
+    --success:#0f6e56; --warning:#854f0b; --danger:#a32d2d;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1c1a; --card:#2a2a27; --text:#f1efe8; --muted:#b4b2a9;
+      --hint:#888780; --border:rgba(255,255,255,0.14); --info-bg:#0c447c;
+      --info-border:#85b7eb; --info-text:#e6f1fb;
+      --success:#5dcaa5; --warning:#efb74f; --danger:#f09595;
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  body{margin:0; padding:max(16px,env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.5; max-width:640px; margin:0 auto; -webkit-text-size-adjust:100%;}
+  h1{font-size:20px; font-weight:600; margin:0 0 16px;}
+  .scores{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:24px;
+    position:sticky; top:env(safe-area-inset-top); background:var(--bg); padding:8px 0; z-index:10;}
+  .scorecard{background:var(--card); border:0.5px solid var(--border); border-radius:12px; padding:14px;}
+  .scorecard .label{font-size:13px; color:var(--muted); margin:0 0 4px;}
+  .scorecard .val{font-size:26px; font-weight:600; margin:0;}
+  .scorecard .val small{font-size:14px; color:var(--muted); font-weight:400;}
+  .scorecard .interp{font-size:13px; margin:6px 0 0; font-weight:500;}
+  .section-title{font-size:12px; color:var(--muted); font-weight:600; margin:0 0 10px;
+    padding-bottom:6px; border-bottom:0.5px solid var(--border);}
+  .section{margin-bottom:24px;}
+  .param{margin-bottom:16px;}
+  .param-label{font-size:14px; font-weight:500; margin:0 0 6px;}
+  .pills{display:flex; gap:8px;}
+  .pill{flex:1; min-width:0; padding:12px 6px; font-size:13px;
+    border:0.5px solid var(--border); border-radius:8px; background:transparent;
+    color:var(--text); cursor:pointer; text-align:center; line-height:1.3; font-family:inherit;}
+  .pill .num{display:block; font-size:11px; color:var(--hint);}
+  .pill.sel{background:var(--info-bg); border-color:var(--info-border); color:var(--info-text); font-weight:500;}
+  .pill.sel .num{color:var(--info-text);}
+  .reset{margin:8px 0 24px; padding:12px; width:100%; font-size:14px; font-family:inherit;
+    border:0.5px solid var(--border); border-radius:8px; background:transparent; color:var(--muted); cursor:pointer;}
+  .note{font-size:12px; color:var(--hint); margin:8px 0 32px; line-height:1.6;}
+</style>
+</head>
+<body>
+<h1>Neonatal respiratory distress score</h1>
+
+<div class="scores">
+  <div class="scorecard">
+    <p class="label">Downes</p>
+    <p class="val"><span id="downes-val">0</span><small>/10</small></p>
+    <p class="interp" id="downes-interp">No distress</p>
+  </div>
+  <div class="scorecard">
+    <p class="label">Silverman-Andersen</p>
+    <p class="val"><span id="silv-val">0</span><small>/10</small></p>
+    <p class="interp" id="silv-interp">No distress</p>
+  </div>
+</div>
+
+<div class="section">
+  <p class="section-title">Shared (both scores)</p>
+  <div class="param"><p class="param-label">Expiratory grunt</p>
+    <div class="pills" data-group="grunt">
+      <button class="pill sel" data-key="grunt" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="grunt" data-val="1">Stethoscope only<span class="num">1</span></button>
+      <button class="pill" data-key="grunt" data-val="2">Audible to ear<span class="num">2</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <p class="section-title">Downes only</p>
+  <div class="param"><p class="param-label">Respiratory rate</p>
+    <div class="pills" data-group="rr">
+      <button class="pill sel" data-key="rr" data-val="0">&lt;60<span class="num">0</span></button>
+      <button class="pill" data-key="rr" data-val="1">60-80<span class="num">1</span></button>
+      <button class="pill" data-key="rr" data-val="2">&gt;80 / apnea<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Cyanosis</p>
+    <div class="pills" data-group="cyan">
+      <button class="pill sel" data-key="cyan" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="cyan" data-val="1">In room air<span class="num">1</span></button>
+      <button class="pill" data-key="cyan" data-val="2">In 40% O&#8322;<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Air entry</p>
+    <div class="pills" data-group="air">
+      <button class="pill sel" data-key="air" data-val="0">Good<span class="num">0</span></button>
+      <button class="pill" data-key="air" data-val="1">Mild decrease<span class="num">1</span></button>
+      <button class="pill" data-key="air" data-val="2">Poor / barely audible<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Retractions</p>
+    <div class="pills" data-group="retr">
+      <button class="pill sel" data-key="retr" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="retr" data-val="1">Mild<span class="num">1</span></button>
+      <button class="pill" data-key="retr" data-val="2">Moderate-severe<span class="num">2</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <p class="section-title">Silverman-Andersen only</p>
+  <div class="param"><p class="param-label">Chest movement (upper)</p>
+    <div class="pills" data-group="chest">
+      <button class="pill sel" data-key="chest" data-val="0">Synchronised<span class="num">0</span></button>
+      <button class="pill" data-key="chest" data-val="1">Lag on inspiration<span class="num">1</span></button>
+      <button class="pill" data-key="chest" data-val="2">See-saw<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Lower chest retraction</p>
+    <div class="pills" data-group="lower">
+      <button class="pill sel" data-key="lower" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="lower" data-val="1">Just visible<span class="num">1</span></button>
+      <button class="pill" data-key="lower" data-val="2">Marked<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Xiphoid retraction</p>
+    <div class="pills" data-group="xiph">
+      <button class="pill sel" data-key="xiph" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="xiph" data-val="1">Just visible<span class="num">1</span></button>
+      <button class="pill" data-key="xiph" data-val="2">Marked<span class="num">2</span></button>
+    </div>
+  </div>
+  <div class="param"><p class="param-label">Nares dilatation</p>
+    <div class="pills" data-group="nares">
+      <button class="pill sel" data-key="nares" data-val="0">None<span class="num">0</span></button>
+      <button class="pill" data-key="nares" data-val="1">Minimal<span class="num">1</span></button>
+      <button class="pill" data-key="nares" data-val="2">Marked<span class="num">2</span></button>
+    </div>
+  </div>
+</div>
+
+<button class="reset" id="reset">Reset all to 0</button>
+
+<p class="note">Grunting is shared by both scores. Downes &lt;4 = no/mild, 4-6 = moderate, &ge;7 = impending failure. Silverman 0 = normal, 1-3 = mild, 4-6 = moderate, &ge;7 = severe. Reference tool only; use clinical judgement.</p>
+
+<script>
+var state = {grunt:0, rr:0, cyan:0, air:0, retr:0, chest:0, lower:0, xiph:0, nares:0};
+function compute(){
+  var downes = state.rr + state.cyan + state.air + state.grunt + state.retr;
+  var silv = state.chest + state.lower + state.xiph + state.nares + state.grunt;
+  document.getElementById('downes-val').textContent = downes;
+  document.getElementById('silv-val').textContent = silv;
+  var di, dc;
+  if(downes < 4){ di='No / mild distress'; dc='var(--success)'; }
+  else if(downes <= 6){ di='Moderate distress'; dc='var(--warning)'; }
+  else { di='Impending failure'; dc='var(--danger)'; }
+  var de = document.getElementById('downes-interp'); de.textContent=di; de.style.color=dc;
+  var si, sc;
+  if(silv === 0){ si='No distress'; sc='var(--success)'; }
+  else if(silv <= 3){ si='Mild distress'; sc='var(--success)'; }
+  else if(silv <= 6){ si='Moderate distress'; sc='var(--warning)'; }
+  else { si='Severe distress'; sc='var(--danger)'; }
+  var se = document.getElementById('silv-interp'); se.textContent=si; se.style.color=sc;
+}
+document.addEventListener('click', function(e){
+  var btn = e.target.closest ? e.target.closest('.pill') : null;
+  if(btn){
+    var key = btn.getAttribute('data-key');
+    state[key] = parseInt(btn.getAttribute('data-val'));
+    var pills = btn.parentNode.getElementsByClassName('pill');
+    for(var i=0;i<pills.length;i++){ pills[i].className = 'pill'; }
+    btn.className = 'pill sel';
+    compute();
+    return;
+  }
+  if(e.target.id === 'reset'){
+    for(var k in state){ state[k] = 0; }
+    var groups = document.getElementsByClassName('pills');
+    for(var g=0; g<groups.length; g++){
+      var ps = groups[g].getElementsByClassName('pill');
+      for(var j=0;j<ps.length;j++){ ps[j].className = (j===0) ? 'pill sel' : 'pill'; }
+    }
+    compute();
+  }
+});
+compute();
+</script>
+</body>
+</html>
